@@ -1,3 +1,37 @@
+## beluga (jazzy) - 2.2.0-1
+
+The packages in the `beluga` repository were released into the `jazzy` distro by running `/tmp/beluga-bloom.On56rG3z/packages/bin/bloom-release beluga --track jazzy --rosdistro jazzy --non-interactive` on `Thu, 10 Dec 2026 17:42:20 -0000`
+
+These packages were released:
+- `beluga`
+- `beluga_amcl`
+- `beluga_ros`
+
+These packages were explicitly ignored:
+- `beluga_benchmark`
+- `beluga_example`
+- `beluga_system_tests`
+- `beluga_tutorial`
+- `beluga_tools`
+- `beluga_vdb`
+
+Version of package(s) in repository `beluga`:
+
+- upstream repository: https://github.com/Ekumen-OS/beluga.git
+- release repository: https://github.com/ros2-gbp/beluga-release.git
+- rosdistro version: `2.1.1-1`
+- old version: `2.1.1-1`
+- new version: `2.2.0-1`
+
+Versions of tools used:
+
+- bloom version: `0.14.4`
+- catkin_pkg version: `1.1.1`
+- rosdep version: `0.27.0`
+- rosdistro version: `1.1.0`
+- vcstools version: `0.1.42`
+
+
 ## beluga (lyrical) - 2.2.0-2
 
 The packages in the `beluga` repository were released into the `lyrical` distro by running `/usr/bin/bloom-release --rosdistro lyrical --track lyrical beluga --edit` on `Thu, 05 Nov 2026 20:34:46 -0000`
